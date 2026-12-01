@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.apifor/apifor",
   "title": "APIFor",
-  "description": "Holidays, postal codes, airports, universities and 12 more datasets, with one key over REST or MCP.",
-  "version": "1.0.0",
+  "description": "10 public datasets and 45 data services for many countries, one API key over REST or MCP.",
+  "version": "1.1.0",
   "websiteUrl": "https://apifor.dev/docs/mcp/",
   "repository": {
     "url": "https://github.com/khmuhtadin/apifor-mcp",
