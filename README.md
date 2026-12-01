@@ -1,5 +1,7 @@
 # APIFor MCP server
 
+[![APIFor MCP connector](https://glama.ai/mcp/connectors/dev.apifor/apifor/badges/score.svg)](https://glama.ai/mcp/connectors/dev.apifor/apifor)
+
 Public data for every country, behind one API key.
 
 This is the remote MCP server for [APIFor](https://apifor.dev). It gives your agent 10 public datasets and 45 data services through the same key and credits as the REST API. Sign in with OAuth or use an API key.
